@@ -1,0 +1,17 @@
+test_ack_loss_offline (__main__.Tests.test_ack_loss_offline) ... ok
+test_consumer_restart (__main__.Tests.test_consumer_restart) ... ok
+test_double_capacity (__main__.Tests.test_double_capacity) ... ok
+test_duplicate_and_reorder (__main__.Tests.test_duplicate_and_reorder) ... ok
+test_late_commit (__main__.Tests.test_late_commit) ... ok
+test_missing_commit_and_expired_reservation (__main__.Tests.test_missing_commit_and_expired_reservation) ... ok
+test_no_consumer (__main__.Tests.test_no_consumer) ... ok
+test_normal (__main__.Tests.test_normal) ... ok
+test_pickup_replay (__main__.Tests.test_pickup_replay) ... ok
+test_restart (__main__.Tests.test_restart) ... ok
+test_stale_epoch (__main__.Tests.test_stale_epoch) ... ok
+test_tampered_secret (__main__.Tests.test_tampered_secret) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.240s
+
+OK
